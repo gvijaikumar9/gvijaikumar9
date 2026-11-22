@@ -44,12 +44,12 @@
 
 ### ✍️ Latest from my blog
 <!-- BLOG-POST-LIST:START -->
+- [Catch a broken Adaptive Card before Teams does](https://www.fivenumber.com/catch-a-broken-adaptive-card-before-teams-does/)
 - [A governance-first MCP server for Microsoft 365 and SharePoint](https://www.fivenumber.com/governance-first-m365-mcp-server/)
 - [Keep SharePoint page view history beyond 90 days](https://www.fivenumber.com/keep-sharepoint-page-view-history-beyond-90-days/)
 - [See what is using your SharePoint storage, down to the file](https://www.fivenumber.com/see-what-is-using-your-sharepoint-storage/)
 - [An org chart web part for SharePoint](https://www.fivenumber.com/an-org-chart-web-part-for-sharepoint/)
 - [How to check an SPFx package before you approve it](https://www.fivenumber.com/check-spfx-package-before-you-approve-it/)
-- [Entra does not email you when an app client secret expires](https://www.fivenumber.com/entra-does-not-email-you-when-a-client-secret-expires/)
 <!-- BLOG-POST-LIST:END -->
 📖 More at **[fivenumber.com](https://www.fivenumber.com)**
 
