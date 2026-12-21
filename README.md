@@ -44,12 +44,12 @@
 
 ### ✍️ Latest from my blog
 <!-- BLOG-POST-LIST:START -->
+- [A bookmarks web part for SharePoint, so each user saves their own links](https://www.fivenumber.com/a-bookmarks-web-part-for-sharepoint-so-each-user-saves-their-own-links/)
 - [Retry any PowerShell command using the server’s Retry-After](https://www.fivenumber.com/retry-any-powershell-command-using-retry-after/)
 - [Check an Entra app registration’s secret and certificate expiry from the command line](https://www.fivenumber.com/check-entra-app-secret-certificate-expiry-command-line/)
 - [Find risky SharePoint sharing links from the command line with CLI for Microsoft 365](https://www.fivenumber.com/find-sharepoint-sharing-links-cli-microsoft365/)
 - [Catch a broken Adaptive Card before Teams does](https://www.fivenumber.com/catch-a-broken-adaptive-card-before-teams-does/)
 - [A governance-first MCP server for Microsoft 365 and SharePoint](https://www.fivenumber.com/governance-first-m365-mcp-server/)
-- [Keep SharePoint page view history beyond 90 days](https://www.fivenumber.com/keep-sharepoint-page-view-history-beyond-90-days/)
 <!-- BLOG-POST-LIST:END -->
 📖 More at **[fivenumber.com](https://www.fivenumber.com)**
 
