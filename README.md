@@ -64,4 +64,4 @@ _My contribution graph and pinned projects are shown below._
 - 💼 LinkedIn: **[Vijay Kumar G](https://www.linkedin.com/in/g-vijai-kumar/)**
 - 🧰 Free tools: **[tools.fivenumber.com](https://tools.fivenumber.com)**
 
-![Profile views](https://komarev.com/ghpvc/?username=gvijaikumar9&label=Profile%20views&color=0e75b6&style=flat)
+
